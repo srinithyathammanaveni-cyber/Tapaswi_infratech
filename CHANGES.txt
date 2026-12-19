@@ -1,0 +1,28 @@
+HOME SECTION REPLACED WITH THE 3D APARTMENT EXPLORER (from tapaswi-site)
+
+src/components/ApartmentExplorer.jsx   markup for the explorer (tower canvas, floor buttons, apartment chips, controls)
+src/components/explorer3d.js           the tapaswi-site 3D code (js/main3d.js) wrapped as initExplorer(root) with clean-up on unmount
+src/components/explorer.css            explorer styles, all scoped under .tx so the rest of the site is unaffected
+src/AethelForm.jsx                     the old .afhero block is replaced by <ApartmentExplorer />
+package.json                           three upgraded to ^0.170.0 (the version tapaswi-site was written for)
+Behaviour: drag to rotate, click a floor, pick an apartment, then Floor plan / Living / Kitchen / Bedroom / Bathroom; Morning/Night toggle (also key N) and brightness slider.
+Touch devices: vertical swipes scroll the page, horizontal swipes rotate (wheel zoom is off so the page always scrolls).
+
+Construction website + Tapaswi company details + Tapaswi 3D tour
+
+src/content.js                  COMPANY block added; BRAND name = Tapaswi Infra Projects; contact/location use COMPANY
+src/AethelForm.jsx              logo, hero top line ("Building construction / Civil engineering", "Incorporated 2010 — Hyderabad"),
+                                hero button "Take the 3D tour", About text and "Company profile / Who we are" section as on the Tapaswi site
+src/App.jsx                     CIN, category, incorporation in contact card; footer shows company name
+src/components/HouseTour.jsx    Tapaswi 3D tour (replaces the older one)
+src/components/tour.css         Tapaswi tour styles
+src/components/BookPortfolio.jsx  portfolio cover label
+index.html                      title and description
+Unchanged: hero photo and styling, blueprint-build scene, portfolio, before/after, estimator, booking, tracking, map.
+
+Tour: night view now lights the front of the house (door lanterns, canopy downlights, path bollards, facade uplights, glow halos and light pools, hedges).
+Tour interiors: tray ceilings with cove lighting, foyer chandelier, green fluted accent wall with round gold mirror, backlit TV niches, patterned rugs, potted plants.
+Materials section removed (component, data file, nav links).
+Tour night view: surroundings lighting (tree uplights and warm canopies, garden and street lamps, lawn and driveway lights, moon, pergola string lights).
+Tour night view: wider surroundings (gate pillar lights + boundary wall, roads with street lamps, lit neighbouring houses, distant city glow).
+Removed the Material study tabs and leftover Materials CSS. Added street lamps with light beams in front of the plot.
